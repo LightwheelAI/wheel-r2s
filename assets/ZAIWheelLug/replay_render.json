@@ -1,0 +1,120 @@
+{
+  "settings": {
+    "/rtx/rtpt/maxBounces": 3,
+    "/rtx/rtpt/cached/enabled": false,
+    "/rtx/rtpt/lightcache/cached/enabled": false,
+    "/rtx/rtpt/adaptiveSampling/disocclusion/enabled": true,
+    "/rtx/rtpt/adaptiveSampling/disocclusion/spp": 4,
+    "/rtx/ambientOcclusion/enabled": true,
+    "/rtx/ambientOcclusion/denoiserMode": 0,
+    "/rtx/raytracing/subpixel/mode": 1,
+    "/rtx/post/dlss/execMode": 2,
+    "/rtx-transient/dldenoiser/enabled": true,
+    "/rtx/raytracing/fractionalCutoutOpacity": true
+  },
+  "camera": {
+    "eye": [
+      -0.75,
+      2.0,
+      1.3
+    ],
+    "target": [
+      0.75,
+      3.17,
+      0.8
+    ],
+    "focal": 32.0,
+    "aperture": 39.37
+  },
+  "edits": [
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_BLACK/Shader",
+      "name": "inputs:diffuse_color_constant",
+      "value": [
+        0.018,
+        0.018,
+        0.018
+      ],
+      "typename": "Color3f"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_BLACK/Shader",
+      "name": "inputs:reflection_roughness_constant",
+      "value": 0.55,
+      "typename": "Float"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white/Shader",
+      "name": "inputs:metallic_constant",
+      "value": 0.55,
+      "typename": "Float"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white/Shader",
+      "name": "inputs:reflection_roughness_constant",
+      "value": 0.52,
+      "typename": "Float"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white/Shader",
+      "name": "inputs:diffuse_tint",
+      "value": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "typename": "Color3f"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white_01/Shader",
+      "name": "inputs:metallic_constant",
+      "value": 0.55,
+      "typename": "Float"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white_01/Shader",
+      "name": "inputs:reflection_roughness_constant",
+      "value": 0.52,
+      "typename": "Float"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white_01/Shader",
+      "name": "inputs:diffuse_tint",
+      "value": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "typename": "Color3f"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white/Shader",
+      "name": "inputs:diffuse_color_constant",
+      "value": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "typename": "Color3f"
+    },
+    {
+      "path": "{ENV_NS}/Robot/Looks/material_DefaultMaterial_white_01/Shader",
+      "name": "inputs:diffuse_color_constant",
+      "value": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "typename": "Color3f"
+    },
+    {
+      "path": "{ENV_NS}/Scene/Workshop/env_light",
+      "name": "inputs:intensity",
+      "value": 1.6,
+      "typename": "Float"
+    }
+  ],
+  "schema": "robofinals.replay_render.v1",
+  "warmup_renders": 48,
+  "renders_per_frame": 8
+}

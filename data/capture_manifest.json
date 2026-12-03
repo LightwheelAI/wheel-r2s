@@ -1,0 +1,38 @@
+{
+  "schema": "wheel-r2s.capture.v2",
+  "first_source_frame_zero_based": 13908,
+  "last_source_frame_zero_based": 14112,
+  "fps": 30,
+  "frames_per_view": 205,
+  "image_size_px": [
+    1920,
+    1080
+  ],
+  "decoded_frames_verified": true,
+  "views": {
+    "left_frontview": {
+      "left_frontview.mp4": "16d79d15771837814c106170aa037ad16c7bb57c061bd5aaed5dc5b03d212789",
+      "left_frontview.json": "0b0c51f5d1a9e4311e55dac75b4d5b1c550644311f753c5b0eb1a7ce143c420d"
+    },
+    "right_frontview": {
+      "right_frontview.mp4": "85ead0323654558f6e33cbc8bd0083a60044188733dfc6b8171c2a65280d650e",
+      "right_frontview.json": "7b659de1fa8c962d0549c48acd8846fdee846a703a37b4801dcd3da0fcdc7d7d"
+    },
+    "left_downview": {
+      "left_downview.mp4": "b24ff79d9d188606bab716cff534e15e4de03b199a8a59752ee427f02712d49d",
+      "left_downview.json": "163dcfc446e9ba039fb3dd0730202aecb0608ed4b2f684f85f029582f379624a"
+    },
+    "right_downview": {
+      "right_downview.mp4": "36531cbaf9663874bc12eac8c19df5dfc1e033099f1d15b6d8b63f1189ad5110",
+      "right_downview.json": "d6a5d17c51c92fc2d36a7d53eefeed8e8de9bb4a37a05f19eeed592e5d0420d0"
+    },
+    "left_sideview": {
+      "left_sideview.mp4": "fede39b749ab3f6b7a18926c32b6458499c6305268ce39aac0955216d4181cf2",
+      "left_sideview.json": "10ff47d3042c360c87e3eb5921c8555576e2ad3df156782bcf4a522693cb8ca7"
+    },
+    "right_sideview": {
+      "right_sideview.mp4": "a15bd3dc46d1c4f958c8259aea362d10bd489a668611976eac7c7cd69c689de2",
+      "right_sideview.json": "03bd287c8989a4a15b04423261689b4aa803924462431741da41770a1d4ec236"
+    }
+  }
+}

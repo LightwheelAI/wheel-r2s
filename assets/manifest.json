@@ -1,0 +1,359 @@
+{
+  "files": [
+    {
+      "path": "assets/WorkshopWheel/robot/g1_sharpa_floating.usda",
+      "bytes": 424353,
+      "sha256": "01294e420c4da73347741a36c994024e121e1872a6a69607d0be04d383779e7f"
+    },
+    {
+      "path": "assets/ZAIWheelLug/background.usd",
+      "bytes": 619,
+      "sha256": "83c86b5c07204b4cb1ab284a0ed04cbbeaf763743bb068f1d348bd76cdce1be3"
+    },
+    {
+      "path": "assets/ZAIWheelLug/background.usda",
+      "bytes": 2055921,
+      "sha256": "4e04d37e53d5786ab70c797458c358acbe46d332e5558eba3b2c51deec0c88be"
+    },
+    {
+      "path": "assets/ZAIWheelLug/manifest.json",
+      "bytes": 2536,
+      "sha256": "abf0a08a862fd5b1a35f7733b7c11eb0e403fb29ab3a049309456c441154af47"
+    },
+    {
+      "path": "assets/ZAIWheelLug/mechanism.usd",
+      "bytes": 115986,
+      "sha256": "4a517645366ee378063ce0fc58f0cb106a38133af85b374ebadafa97801b29ca"
+    },
+    {
+      "path": "assets/ZAIWheelLug/replay_render.json",
+      "bytes": 3009,
+      "sha256": "ce38c4c40cb4efda34a75158ec54a908407b2e14a5e0644adb6aea5cc2c0ef3c"
+    },
+    {
+      "path": "assets/ZAIWheelLug/screw.usd",
+      "bytes": 72722,
+      "sha256": "0af75c1ea8acd52c98edc45034ed068f263105d5fb57932b8d545c855ef41bca"
+    },
+    {
+      "path": "assets/ZAIWheelLug/tool.usd",
+      "bytes": 28968,
+      "sha256": "6e8b7d48b14cfc8d74f5f28ce3f3950118bf3bc1f2c84d3c59029a76cc222350"
+    },
+    {
+      "path": "assets/ZAI_example002/README.txt",
+      "bytes": 672,
+      "sha256": "9207b81cf23ce4c9047ee4020fecf36a7aafe64a9cd4851d3b5fe858a4ae138f"
+    },
+    {
+      "path": "assets/ZAI_example002/SHA256SUMS",
+      "bytes": 6140,
+      "sha256": "2f57c1d6ea76b63c4d9d676a233afb7bee1fd4c028b5cbbb41d43040dac67862"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/03256ca96700c6d445a3_plastic_satin_roughness.png",
+      "bytes": 504684,
+      "sha256": "03256ca96700c6d445a32927ae6cbaec811f2e5fa4d7b0bf6eb42b677e7e7f97"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/0efa814099ecdb80e42e_concrete_color.png",
+      "bytes": 3831237,
+      "sha256": "0efa814099ecdb80e42e41035b2dcfcbd51573f0e045f18a9a786185e2214e19"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/1fd979c5c9d8f03cbd62_yellow_wear_roughness.png",
+      "bytes": 1049939,
+      "sha256": "1fd979c5c9d8f03cbd6286f12dbf4b3d28c6565fccff0df1146d227a66455987"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/2422a1c939a87db8e846_label_3.png",
+      "bytes": 33427,
+      "sha256": "2422a1c939a87db8e846e5bd4f44a64e5e92112bfa756c8a5acdd73eab08364e"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/29b88fbc21e04b826dd7_caliper_normal.png",
+      "bytes": 1021291,
+      "sha256": "29b88fbc21e04b826dd7b6501995366e74fb7f4debbed566f6ecd3dc704deaf1"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/29b88fbc21e04b826dd7_hub_normal.png",
+      "bytes": 1021291,
+      "sha256": "29b88fbc21e04b826dd7b6501995366e74fb7f4debbed566f6ecd3dc704deaf1"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/29b88fbc21e04b826dd7_shoulder_normal.png",
+      "bytes": 1021291,
+      "sha256": "29b88fbc21e04b826dd7b6501995366e74fb7f4debbed566f6ecd3dc704deaf1"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/2a645cf91f970635570b_carton_label.png",
+      "bytes": 14834,
+      "sha256": "2a645cf91f970635570badcd9de4976fa21c0482f8f8653794a809baaa41afc7"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/2b31a8f57628c63fda75_label_1.png",
+      "bytes": 36807,
+      "sha256": "2b31a8f57628c63fda752985bfc0c87d7796ee9e345b5d07fa0355d670e895dc"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/2dc30faa8c718e38e732_wall_basecolor.png",
+      "bytes": 338847,
+      "sha256": "2dc30faa8c718e38e73233bf9d105f261b63551bd4a6acff8b935aac0ad22f11"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/3294bef0a31455faeda7_notice_0.png",
+      "bytes": 385630,
+      "sha256": "3294bef0a31455faeda785f350d81287f4fbf6f36f14beef97598316e8188b5e"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/350629246d3e7469343c_caliper_roughness.png",
+      "bytes": 247138,
+      "sha256": "350629246d3e7469343c81f9487c8fd855d2eb2c29f1216f79ca901422961758"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/367984154c284fec90ec_spray_2.png",
+      "bytes": 12548,
+      "sha256": "367984154c284fec90ec3121cffcc850dba2f9404869e98430aeae8985c98ccf"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/385f11bae99404496189_spray_1.png",
+      "bytes": 12557,
+      "sha256": "385f11bae9940449618948784d001eee8636753ab2812e5b2f23298800e5f019"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/47007530e75a18870332_hub_roughness.png",
+      "bytes": 238401,
+      "sha256": "47007530e75a18870332b3cf0fe16ecedf00c6395b39dab102eebac2b15aa161"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/4b1d3eb641a5be4d37af_floor_basecolor.png",
+      "bytes": 2518132,
+      "sha256": "4b1d3eb641a5be4d37afb19027672ee1451c587f684c38f9446fb64bc42e250c"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/4d09762dbbcdc220757b_instruction_rectified.png",
+      "bytes": 12163,
+      "sha256": "4d09762dbbcdc220757b0f8b3324479a83d7fb7e0d6e12b1b41187d582baa20e"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/525d82da32bb3131f567_tin_0.png",
+      "bytes": 13606,
+      "sha256": "525d82da32bb3131f56777f59661dc7b69fb413dd32cd18b3d78fe77329d4c9f"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/5521d25c69d6e96e7c6b_wall_roughness.png",
+      "bytes": 267350,
+      "sha256": "5521d25c69d6e96e7c6b987b710a11197c90232188fa282f434c4b21ce0d774a"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/5c73e9a6375dcf57aa23_notice_3.png",
+      "bytes": 383598,
+      "sha256": "5c73e9a6375dcf57aa2375263e2447df65271c80d44298d1ec5eae96aff85006"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/5ce00302773b0b52d2cf_plastic_normal.png",
+      "bytes": 1054744,
+      "sha256": "5ce00302773b0b52d2cf69c9b94d9e13f3e3c615d52b71585f137f5c4d816c8c"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/5db680e50d4b9172937d_runway_roughness.png",
+      "bytes": 658019,
+      "sha256": "5db680e50d4b9172937d9dcc1256b3fd2e98e56955786810279a2684ceef6dd8"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/711f93e7f80fb54d893c_color_178204255.hdr",
+      "bytes": 109,
+      "sha256": "711f93e7f80fb54d893cd0b1515be1dca25f3108144c294f92b8d382574190da"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/71c25c7a71ba25b365e1_label_0.png",
+      "bytes": 36160,
+      "sha256": "71c25c7a71ba25b365e189dc07a37fa914109035c7b73f7084731a1d14d4f19a"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/7b9041e9b10833ae7fed_notice_4.png",
+      "bytes": 384722,
+      "sha256": "7b9041e9b10833ae7feddab22e1fd681d273cc7e1e4b9419a564d7328a01073b"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/875d52602614c66d939b_hub_basecolor.png",
+      "bytes": 1346176,
+      "sha256": "875d52602614c66d939b0013c92f0dc919441cd08a0e806a609cde81f52f35a1"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/90e36b8ba4ff3915d3fd_yellow_wear_basecolor.png",
+      "bytes": 1380332,
+      "sha256": "90e36b8ba4ff3915d3fdfb395eae1ec3ffcd83f2be1a6b049fc8ea423d131625"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/910387f6cac89982dd51_caliper_metallic.png",
+      "bytes": 261940,
+      "sha256": "910387f6cac89982dd5109ef29a1ee1ddf157cf6f3b44199f7029c271de3af7d"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/a9e341854c83a5f85e55_label_2.png",
+      "bytes": 37813,
+      "sha256": "a9e341854c83a5f85e5586643db85223220183df400138c5bc44d898aa606b3b"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/aaf0bd2d447e2eb3286f_label_5.png",
+      "bytes": 36805,
+      "sha256": "aaf0bd2d447e2eb3286f6d66a57a79bdfc4a5a56d8896af36afaca2dc3977686"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/b6548437447e667678f4_notice_5.png",
+      "bytes": 385283,
+      "sha256": "b6548437447e667678f49da7944e1d6b6fd126d75389426547cd3afc4cbda671"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/be59474b265cd3bcb965_floor_roughness.png",
+      "bytes": 785101,
+      "sha256": "be59474b265cd3bcb96566c265f9d3834897bb25ef4eb41c4bf3828bf1862727"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/c08de7b5833f05bb7418_floor_roughness.png",
+      "bytes": 175121,
+      "sha256": "c08de7b5833f05bb7418c5709e86bc8ea2406fd6bef0f66339ce19a997dcb21c"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/c3eec53edef6824403e1_hub_metallic.png",
+      "bytes": 240465,
+      "sha256": "c3eec53edef6824403e1d658b159c6928bd29051e5a712cc49f9ade18c81855d"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/c4d25ce6e1783e8204b3_badge_diffuse.png",
+      "bytes": 23592,
+      "sha256": "c4d25ce6e1783e8204b31eb684eb4d8ddd982dd4f28e5d5789409379fc644ba9"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/cd52d07bdb1d14a7f732_floor_basecolor.png",
+      "bytes": 756063,
+      "sha256": "cd52d07bdb1d14a7f732e498ee31879e328dea8eb2a88e9ba9a21e6cf34fc43d"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/cdbe8e8fffb58316a8ba_dial_low.png",
+      "bytes": 25405,
+      "sha256": "cdbe8e8fffb58316a8ba763363e8023df28b9eb7debf81d31b99a2f738dfe470"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/d286386ebc534e99f3bf_shoulder_basecolor.png",
+      "bytes": 1322413,
+      "sha256": "d286386ebc534e99f3bf229847667400411dca01d5a85c9d64158fb0f0ddb76f"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/d6ca34285d8551da5b7d_shoulder_metallic.png",
+      "bytes": 219686,
+      "sha256": "d6ca34285d8551da5b7d19c6b3db262dae3fe9a2fa9c01fb82c43b21a1d3a60c"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/d751ff1c2e060c1994f3_spray_0.png",
+      "bytes": 12580,
+      "sha256": "d751ff1c2e060c1994f33e2b4294f8945d5da6806bffa11e0a9730941135cb91"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/d8c30aca036b1198dbc6_dial_high.png",
+      "bytes": 31044,
+      "sha256": "d8c30aca036b1198dbc637157f019fac07a25d70849cce3e575dcc15436e7b55"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/dffad9571fd8b9572632_wall_color.png",
+      "bytes": 7858204,
+      "sha256": "dffad9571fd8b95726321eba7115aaaa5716742e8af4b001fbd9b94bbbdfc855"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/e2b559dc964b1596b8d4_tin_1.png",
+      "bytes": 13598,
+      "sha256": "e2b559dc964b1596b8d4aa1e7b0164ae7f59135bcf363cac705cc4af6c782e50"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/e3173390999db66476ed_brand_rectified.png",
+      "bytes": 7529,
+      "sha256": "e3173390999db66476edfe0a151ee5ad8a38811875df3bbbcf8fa0a5609b8b1b"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/e58bdb7fb8bd60c94e2e_steel_roughness.png",
+      "bytes": 2506437,
+      "sha256": "e58bdb7fb8bd60c94e2e667cb0bc46e7da4203cd3ee99769b20efe84f8a00cf6"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/e65961e4bdc794e49692_concrete_roughness.png",
+      "bytes": 632263,
+      "sha256": "e65961e4bdc794e49692d3714763d2d1aaa8d33b179a1670aff13181e376acce"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/e94fda5c9d8ec8a792bd_steel_basecolor.png",
+      "bytes": 3063641,
+      "sha256": "e94fda5c9d8ec8a792bd029b5c643c85027022e18cf082fe3cce10ae0165e62d"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/f0df9aaf2abca6940058_shoulder_roughness.png",
+      "bytes": 231482,
+      "sha256": "f0df9aaf2abca69400580f2ca85803d6bc931d2f8e7bd2eac25f3972c467a37d"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/f2d96e154d86dd54e1c7_label_4.png",
+      "bytes": 35554,
+      "sha256": "f2d96e154d86dd54e1c7525d8ec8a205ba17a588edc7da15c0768f95edded249"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/f5dae35f1fcbc7676c87_notice_2.png",
+      "bytes": 384731,
+      "sha256": "f5dae35f1fcbc7676c871d8a815536cb5b863364d5680d32b89345aeecfb8708"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/f5f61fb9b3e60a17a945_notice_1.png",
+      "bytes": 384081,
+      "sha256": "f5f61fb9b3e60a17a945915992cb441c063d32746f3cab5104f7989ebdbfea91"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/fd05a50edcfa687f8e64_tin_2.png",
+      "bytes": 13501,
+      "sha256": "fd05a50edcfa687f8e64691be7a2dca74f42eda82acc17305b7d81bd585b986e"
+    },
+    {
+      "path": "assets/ZAI_example002/assets/fda529b4701e8977ac2d_caliper_basecolor.png",
+      "bytes": 1359152,
+      "sha256": "fda529b4701e8977ac2dcb436430c25061f86a500ec26f2f678b8073f771718f"
+    },
+    {
+      "path": "assets/ZAI_example002/manifest.json",
+      "bytes": 10467,
+      "sha256": "648d4e11fb91c6b486c87ad5f4bf88b25faeacab6a1a98c6b056b6735869d9ab"
+    },
+    {
+      "path": "assets/ZAI_example002/scene.usdc",
+      "bytes": 651986800,
+      "sha256": "df1fb123880eedca6f37f33ed13f75ca84cffacfb9de3496be88c60cb83d46f7"
+    },
+    {
+      "path": "assets/ZAI_example002/source_preview.png",
+      "bytes": 1759938,
+      "sha256": "ec0e506fea6630418f35a01012f3ad06a90945dbee6c7a953fc5a91e5520062c"
+    },
+    {
+      "path": "assets/robot_sources/g1_29dof_with_hand_rev_1_0_wbc.usd",
+      "bytes": 48382923,
+      "sha256": "f971e6f81c2bfbb0ca74f4954b15799718c9335a2560e320a75a0819b2689714"
+    },
+    {
+      "path": "assets/robot_sources/g1_sharpa.usd",
+      "bytes": 69221722,
+      "sha256": "acdf5660d125b268c8a8ed3b65c9bc72acbedae6b7e4ee299614ff6c1c3d2435"
+    },
+    {
+      "path": "assets/homie_v2/stand.onnx",
+      "bytes": 1886682,
+      "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18"
+    },
+    {
+      "path": "assets/homie_v2/walk.onnx",
+      "bytes": 1886682,
+      "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+    },
+    {
+      "path": "assets/WorkshopWheel/robot/kinematics.json",
+      "bytes": 113994,
+      "sha256": "96146beca60e12f7296d551e7b20269dd04256901473e281a7a96c186a26c87f"
+    }
+  ]
+}

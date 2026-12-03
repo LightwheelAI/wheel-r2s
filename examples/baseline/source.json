@@ -1,0 +1,16 @@
+{
+  "schema": "wheel-r2s.baseline.v1",
+  "actions": 6731,
+  "action_width": 65,
+  "control_dt_s": 0.02,
+  "simulated_s": 134.62,
+  "backend": "newton",
+  "robot": "G1 + Sharpa",
+  "controller": "Homie V2 / DecoupledWBC",
+  "actions_sha256": "2bf198c41cfd18a3444e1c5f3d9272456db15d3fbdaaac0be09665dbaa85c927",
+  "files": {
+    "reset.h5": "b490fece332ca2150a1e62a7dac35f4952ca55035dc8d6da159244e5b7a959fa",
+    "controls.npy": "d9a3ed7d3eb4b681416edcd52ae947c4042e293299a59316531f653811c4e499",
+    "scene.usda": "d5747111accd5810cbf8544c0bd1a332e0541202b83bc6c3fe4111a8e6ce2730"
+  }
+}

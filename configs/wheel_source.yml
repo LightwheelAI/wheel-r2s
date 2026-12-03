@@ -1,0 +1,78 @@
+application: eval
+record: false
+execute_mode: EVAL
+physics_backend: newton
+device: cuda:0
+num_envs: 1
+headless_mode: true
+scene_backend: local
+scene_name: Workshop
+task_backend: local
+task_name: G1WheelTightenRLTask
+robot_name: G1-Sharpa-Biped
+seed: 42
+replay_retain_scene_physics: true
+resample_objects_placement_on_reset: false
+resample_robot_placement_on_reset: false
+enable_pinocchio: false
+biped_robot_asset: assets/WorkshopWheel/robot/g1_sharpa_floating.usda
+biped_initial_position:
+- 0.4
+- 3.70
+- 0.78
+biped_initial_rotation:
+- 0
+- 0
+- 0
+- 1
+biped_base_height: 0.74
+biped_initial_arm_positions:
+  left_shoulder_pitch_joint: 0.65
+  right_shoulder_pitch_joint: 0.35
+workshop_assets: assets/ZAIWheelLug
+biped_initial_hand_positions:
+  right_thumb_CMC_FE: -0.04334759712219238
+  right_thumb_CMC_AA: -0.11055273562669754
+  right_thumb_MCP_FE: 0.18538901209831238
+  right_thumb_MCP_AA: -0.0568365715444088
+  right_thumb_IP: 0.6101439595222473
+  right_index_MCP_FE: 1.0438374280929565
+  right_index_MCP_AA: 0.0
+  right_index_PIP: 1.744300127029419
+  right_index_DIP: 0.7136256694793701
+  right_middle_MCP_FE: 1.162866234779358
+  right_middle_MCP_AA: 0.0
+  right_middle_PIP: 1.6559906005859375
+  right_middle_DIP: 0.8429616689682007
+  right_ring_MCP_FE: 0.9534117579460144
+  right_ring_MCP_AA: 0.0
+  right_ring_PIP: 1.744300127029419
+  right_ring_DIP: 0.8386216163635254
+  right_pinky_CMC: 0.0
+  right_pinky_MCP_FE: 0.7783296704292297
+  right_pinky_MCP_AA: 0.0
+  right_pinky_PIP: 1.744300127029419
+  right_pinky_DIP: 1.010467767715454
+biped_arm_stiffness: 400
+biped_arm_damping: 8
+biped_record_tool_contacts: true
+newton_contact_impratio: 200
+newton_deterministic_contacts: true
+newton_contact_capacity: 65536
+workshop_camera_position:
+- -1.45
+- 2.3
+- 1.7
+workshop_camera_target:
+- 0.5
+- 3.6
+- 0.75
+rl_episode_length_s: 180
+rl_randomization_m: 0.002
+rl_discount: 0.99
+biped_tool_tracking: false
+biped_kinematics: assets/WorkshopWheel/robot/kinematics.json
+enable_cameras: true
+
+# Reset-relative heading feedback uses IMU gravity and gyro only.
+biped_heading_hold_gain: 1.5

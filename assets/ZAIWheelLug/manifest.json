@@ -1,0 +1,93 @@
+{
+  "source_scene": "../ZAI_example002/scene.usdc",
+  "socket_center_tool": [
+    0.0036,
+    0,
+    0
+  ],
+  "source_scene_sha256": "df1fb123880eedca6f37f33ed13f75ca84cffacfb9de3496be88c60cb83d46f7",
+  "collision_mesh_geometry_changed": true,
+  "object_commands_after_reset": false,
+  "tool": {
+    "position": [
+      0.7999999999999998,
+      3.61,
+      0.6675412052195173
+    ],
+    "quaternion_xyzw": [
+      -0.0031543214883321983,
+      0.9965595316428758,
+      0.08207415811080143,
+      -0.011089757350075903
+    ]
+  },
+  "screw": {
+    "position": [
+      1.029275342889602,
+      3.129388047463151,
+      0.7992711685735618
+    ],
+    "quaternion_xyzw": [
+      0.0015207908091606746,
+      0.7411757009559924,
+      -0.6713071413511376,
+      0.001729010894093678
+    ]
+  },
+  "placement_revision": "zai_example002_right_front_lug_v2",
+  "target_wheel": "vehicle_right_front",
+  "tool_support_prim": "/World/Workshop/A_side_fixture_left_deck",
+  "floating_robot": {
+    "asset": "../WorkshopWheel/robot/g1_sharpa_floating.usda",
+    "movable_joints": 73,
+    "world_fixed_joint": false,
+    "planar_base_joints": false,
+    "gravity_compensation": false
+  },
+  "wheel_lug_layout": {
+    "modified_source_meshes": [
+      {
+        "path": "/World/Workshop/TaskVehicle/wheel_cast_lattice__1_0_9/planar_web_001",
+        "original_volume_m3": 0.0005169745841860455,
+        "opened_volume_m3": 0.0004967323542633464
+      },
+      {
+        "path": "/World/Workshop/TaskVehicle/source_brake_hub_flange/source_brake_hub_flange_002",
+        "original_volume_m3": 0.00026057006566628654,
+        "opened_volume_m3": 0.0001945829856716518
+      }
+    ],
+    "lug_count": 5,
+    "active_lug_index": 3,
+    "lug_centres_yz_m": [
+      [
+        3.1,
+        0.89
+      ],
+      [
+        3.0524471741852426,
+        0.8554508497187473
+      ],
+      [
+        3.0706107373853766,
+        0.7995491502812526
+      ],
+      [
+        3.1293892626146236,
+        0.7995491502812526
+      ],
+      [
+        3.1475528258147576,
+        0.8554508497187473
+      ]
+    ],
+    "pitch_circle_diameter_m": 0.1,
+    "mounting_bore_radius_m": 0.015,
+    "central_bore_radius_m": 0.024,
+    "dimensions_verified_from_real_vehicle": false,
+    "task_scope": "tighten one pre-installed off-axis wheel mounting fastener",
+    "evidence": "EGO 13.0s and 18.5s: socket on mounting circle; axle opening remains visible"
+  },
+  "facing_tolerance_deg": 15.0,
+  "mechanics_source": "WorkshopWheel passive M12x1.5 screw, thread, seat and tool only"
+}

@@ -1,0 +1,19 @@
+# Install with --no-deps; sim-python.txt supplies the tested runtime overrides.
+# Isaac Lab beta2 is distributed through NVIDIA, not pypi.org.
+isaaclab @ https://pypi.nvidia.com/isaaclab/isaaclab-3.0.0b2-py3-none-any.whl#sha256=386fcbe043ae98c880468f30872ffcdbfb37f26dc6756b9dc2bbe0226947eb11
+isaacsim==6.0.1.0
+isaacsim-kernel==6.0.1.0
+isaacsim-app==6.0.1.0
+isaacsim-core==6.0.1.0
+isaacsim-asset==6.0.1.0
+isaacsim-gui==6.0.1.0
+isaacsim-replicator==6.0.1.0
+isaacsim-rl==6.0.1.0
+isaacsim-robot==6.0.1.0
+isaacsim-robot-motion==6.0.1.0
+isaacsim-sensor==6.0.1.0
+isaacsim-storage==6.0.1.0
+isaacsim-utils==6.0.1.0
+isaacsim-extscache-kit==6.0.1.0
+isaacsim-extscache-kit-sdk==6.0.1.0
+isaacsim-extscache-physics==6.0.1.0

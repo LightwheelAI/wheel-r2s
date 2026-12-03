@@ -1,0 +1,12 @@
+/data/private/
+/runs/
+/.venv/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+.pytest_cache/
+/build/
+/dist/
+*.log

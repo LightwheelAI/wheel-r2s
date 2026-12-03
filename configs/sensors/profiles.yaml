@@ -1,0 +1,35 @@
+schema: robofinals.robot_sensors.v1
+calibration_status: provisional simulation mounts; no hardware calibration supplied
+profiles:
+  head: [head]
+  head-right-wrist: [head, right_wrist]
+cameras:
+  head:
+    parent: Robot/torso_link
+    sensor_name: wheel_ego_camera
+    observation_key: rgb
+    position_m: [0.10209156, -0.00937542, 0.42446595]
+    quaternion_xyzw: [0.0, 0.4226182617, 0.0, 0.9063077870]
+    convention: world
+    width: 320
+    height: 240
+    period_s: 0.04
+    focal_length: 17.5
+    horizontal_aperture: 38.1958
+    vertical_aperture: 28.64685
+    clipping_range_m: [0.03, 100.0]
+  right_wrist:
+    parent: Robot/hand/north/north/right_arm_link_7
+    sensor_name: wheel_right_wrist_camera
+    observation_key: right_wrist_rgb
+    position_m: [0.025, 0.055, 0.06]
+    # Local optical direction: 15 degree yaw and 10 degree upward pitch.
+    quaternion_xyzw: [0.0113761072, -0.0864101133, 0.1300295007, 0.9876721144]
+    convention: world
+    width: 320
+    height: 240
+    period_s: 0.04
+    focal_length: 17.5
+    horizontal_aperture: 38.1958
+    vertical_aperture: 28.64685
+    clipping_range_m: [0.025, 100.0]

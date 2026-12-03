@@ -1,0 +1,10 @@
+assets/ZAI_example002/** filter=lfs diff=lfs merge=lfs -text
+*.usd filter=lfs diff=lfs merge=lfs -text
+*.usda filter=lfs diff=lfs merge=lfs -text
+*.usdc filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+
+# Small authored layers are source files.
+examples/**/scene.usda !filter !diff !merge text
+examples/scene-format.usda !filter !diff !merge text

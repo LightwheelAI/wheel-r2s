@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wheel-r2s"
+version = "0.1.0"
+description = "Matched Newton replay and scoring for wheel-fastener real-to-sim calibration"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = ["numpy", "scipy", "torch", "gymnasium", "onnxruntime==1.27.0", "PyYAML", "h5py"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

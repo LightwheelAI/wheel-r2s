@@ -1,0 +1,114 @@
+{
+  "scope": "One first-fastener capture. Prior local full Newton states rescored by the standalone implementation. A supports an independent GPU launch through five checksummed replay controls with both original and modified calibration.",
+  "complete_replay": {
+    "steps": 6731,
+    "actions_sha256": "2bf198c41cfd18a3444e1c5f3d9272456db15d3fbdaaac0be09665dbaa85c927",
+    "seconds": 134.62,
+    "state_trace_sha256": "6e1ec675e3559ece6e0ad5a2d78de8260ab773b962837f3e203977ba59ddb8ad",
+    "wall_s": 2527.5449756905437
+  },
+  "reference": {
+    "capture_manifest_sha256": "e01d81776de8fb99d537ede0b5f680e5f2f1a0de80ec79103fb1573a787eaa98",
+    "judge_reference_sha256": "740a6b88ad3f38d9f8c1d117f4fed0369736be5d9ddfa3bb4435f7b081a9a676",
+    "views": 6,
+    "frames_per_view": 205,
+    "scored_timestamps": 17
+  },
+  "scores": {
+    "size": 20.27278687112117,
+    "trajectory": 20.811283986395104,
+    "completion": 20
+  },
+  "total": 61.084070857516274,
+  "trajectory_by_phase": {
+    "pickup": 4.166588945389489,
+    "carry_align": 4.182144913509587,
+    "turn": 6.484791272305202,
+    "withdraw": 5.977758855190826
+  },
+  "completion": {
+    "scores": {
+      "pick_and_carry": 5,
+      "engagement": 5,
+      "tightening": 8,
+      "withdrawal": 2
+    },
+    "evidence_window": {
+      "start_s": 107.10000000000001,
+      "end_s": 127.12,
+      "tightening_deg": 30.122009343935567,
+      "pitch_residual_mm": 0.017841990778051136,
+      "lateral_mm": 0.13091541274291724,
+      "tilt_deg": 0.0857858175625848
+    },
+    "closest_gap_mm": 4.687042886281507,
+    "final_axial_clearance_mm": 49.730771846364235,
+    "engagement_evidence": "proximal screw motion and pitch; no contact records in this replay"
+  },
+  "standalone_smoke": {
+    "original": {
+      "steps": 5,
+      "setup_s": 144.5625399183482,
+      "step_wall_s": 2.0212324913591146
+    },
+    "modified": {
+      "steps": 5,
+      "setup_s": 66.045555036515,
+      "step_wall_s": 1.9850347880274057,
+      "geometry_factor": 1.05,
+      "mass_factor": 1.1,
+      "grip_friction_factor": 0.95,
+      "confirmed_reset_offset_m": [
+        0.01,
+        0,
+        0.005
+      ]
+    }
+  },
+  "usd_layer_smoke": {
+    "steps": 5,
+    "completed": true,
+    "setup_s": 67.34065255708992,
+    "wall_s": 2.0517115760594606,
+    "tool_scale": 1.1,
+    "scene_layer_sha256": "519fadf491df4a988cd891e56eb621b486bf3210173039bbecaa7a9628dd93ff",
+    "tool_sha256": "837c5dfb24ca4d9b3ea9ec0b8a785a082c83f545d58cddc12ee43595d5f4b7fb"
+  },
+  "full_asset_bundle_smoke": {
+    "scope": "Trusted official asset bundle consumed through manifest; state-only Newton startup, reset and first five controls.",
+    "completed": true,
+    "steps": 5,
+    "recorded_samples": 6,
+    "control_dt_s": 0.02,
+    "physics_dt_s": 0.001,
+    "setup_s": 66.52908191084862,
+    "wall_s": 2.094391096383333,
+    "manifest_sha256": "71b404faee1f5ae3fc56a6fc47a6e0e662ebbe8e5b2d361038a39d8458299bc8",
+    "assets": {
+      "background": {
+        "path": "scene/ZAIWheelLug/background.usd",
+        "sha256": "83c86b5c07204b4cb1ab284a0ed04cbbeaf763743bb068f1d348bd76cdce1be3"
+      },
+      "tool": {
+        "path": "scene/ZAIWheelLug/tool.usd",
+        "sha256": "6e8b7d48b14cfc8d74f5f28ce3f3950118bf3bc1f2c84d3c59029a76cc222350"
+      },
+      "fastener": {
+        "path": "scene/ZAIWheelLug/screw.usd",
+        "sha256": "0af75c1ea8acd52c98edc45034ed068f263105d5fb57932b8d545c855ef41bca"
+      }
+    },
+    "actions_sha256": "2bf198c41cfd18a3444e1c5f3d9272456db15d3fbdaaac0be09665dbaa85c927",
+    "state_trace_sha256": "28da10b8653b9477fda4cd70922dad2e4fed7890503c20f258aadf99929330f9",
+    "initial_pose_max_abs_error": {
+      "tool": 0.0,
+      "fastener": 0.0
+    },
+    "state_channels": [
+      "tool",
+      "screw",
+      "root",
+      "palm"
+    ]
+  }
+}
